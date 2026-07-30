@@ -1,189 +1,149 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Central de Entretenimento e Esportes</title>
-    <!-- Tailwind CSS para estilização rápida e moderna -->
+    <title>PlayStream - Central de Entretenimento 24h</title>
+    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        .hero-bg {
-            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1920&q=80');
-            background-size: cover;
-            background-position: center;
-        }
-    </style>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-emerald-500 selection:text-white">
+<body class="bg-slate-950 text-slate-100 font-sans selection:bg-emerald-500 selection:text-white">
 
-    <!-- HEADER / HERO SECTION -->
-    <header class="hero-bg min-h-[90vh] flex flex-col justify-between px-6 py-8 md:px-16 lg:px-24">
-        <nav class="flex justify-between items-center max-w-7xl mx-auto w-full">
-            <div class="text-2xl font-bold tracking-wider text-emerald-400">
-                <i class="fa-solid fa-tv mr-2"></i>PlayStream
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-500 to-teal-400 flex items-center justify-center shadow-lg shadow-emerald-500/20">
+                    <i class="fa-solid fa-play text-slate-950 font-bold text-lg"></i>
+                </div>
+                <span class="text-xl font-extrabold tracking-wider bg-gradient-to-r from-white to-slate-400 bg-clip-text text-transparent">PLAY<span class="text-emerald-400">STREAM</span></span>
             </div>
-            <a href="https://wa.me/5519991733359?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20pedir%20meu%20teste%20gratuito." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-5 py-2.5 rounded-full transition shadow-lg shadow-emerald-600/30 text-sm md:text-base">
-                <i class="fa-brands fa-whatsapp mr-1.5"></i> Teste Grátis
-            </a>
-        </nav>
-
-        <div class="max-w-4xl mx-auto text-center my-auto py-12">
-            <span class="bg-emerald-500/10 text-emerald-400 text-xs md:text-sm font-semibold px-4 py-1.5 rounded-full border border-emerald-500/20 uppercase tracking-widest inline-block mb-6">
-                ⚡ Estabilidade e Qualidade 4K / FHD
-            </span>
-            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
-                Transforme sua TV em uma central completa de <span class="text-emerald-400">entretenimento e esportes</span>
-            </h1>
-            <p class="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
-                Assista aos canais fechados, futebol ao vivo sem travamento e os maiores lançamentos do cinema direto na sua Smart TV, TV Box ou celular. Tudo sem antena e sem fidelidade!
-            </p>
-            
-            <!-- Botão Principal com Destaque -->
-            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-                <a href="https://wa.me/5519991733359?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20pedir%20meu%20teste%20gratuito." target="_blank" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-lg px-8 py-4 rounded-xl transition shadow-xl shadow-emerald-600/40 flex items-center justify-center gap-3 transform hover:-translate-y-0.5">
-                    <i class="fa-brands fa-whatsapp text-2xl"></i> QUERO MEU TESTE GRÁTIS AGORA
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#beneficios" class="hover:text-emerald-400 transition">Benefícios</a>
+                <a href="#planos" class="hover:text-emerald-400 transition">Conteúdo & Preço</a>
+                <a href="#compatibilidade" class="hover:text-emerald-400 transition">Dispositivos</a>
+            </nav>
+            <div>
+                <a href="https://wa.me/5519999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20meu%20teste%20gratuito%20do%20PlayStream." target="_blank" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-5 py-2.5 rounded-xl shadow-lg shadow-emerald-500/20 transition transform hover:-translate-y-0.5 flex items-center gap-2 text-sm">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Teste Grátis
                 </a>
             </div>
-            <p class="text-xs text-slate-400 mt-3">⚡ Atendimento rápido via WhatsApp. Liberação imediata.</p>
-        </div>
-
-        <div class="text-center text-slate-500 text-xs">
-            Compatível com Smart TV Samsung, LG, Roku, Android TV, TV Box, Computador e Celular.
         </div>
     </header>
 
-    <!-- SEÇÃO DE DEMONSTRAÇÃO PRINCIPAL (Cinema em Casa) -->
-    <section class="py-16 px-6 max-w-6xl mx-auto text-center">
-        <h2 class="text-2xl md:text-3xl font-bold mb-4">Veja a interface funcionando na prática</h2>
-        <p class="text-slate-400 mb-8 max-w-xl mx-auto">Categorias organizadas, navegação fluida e conteúdos atualizados diariamente para toda a família.</p>
-        
-        <div class="relative rounded-2xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-900 p-2">
-            <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=1200&q=80" alt="Cinema em Casa" class="rounded-xl w-full object-cover max-h-[500px]">
-        </div>
-    </section>
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-44 md:pb-32 relative overflow-hidden">
+        <!-- Glow background effects -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
-    <!-- GALERIA DE CONTEÚDO (Esportes e Séries) -->
-    <section class="py-12 px-6 max-w-7xl mx-auto">
-        <div class="text-center max-w-3xl mx-auto mb-12">
-            <h2 class="text-2xl md:text-3xl font-bold mb-3">Tudo o que você gosta em um só lugar</h2>
-            <p class="text-slate-400">Esportes ao vivo, programação infantil, documentários e os maiores sucessos do cinema.</p>
-        </div>
-
-        <div class="grid md:grid-cols-3 gap-8">
-            <!-- Card Imagem 1: Esportes -->
-            <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-xl hover:border-emerald-500/50 transition">
-                <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=80" alt="Futebol e Esportes" class="h-48 w-full object-cover">
-                <div class="p-6">
-                    <h3 class="text-xl font-bold mb-2 text-emerald-400"><i class="fa-solid fa-futbol mr-2"></i>Esportes Ao Vivo</h3>
-                    <p class="text-slate-400 text-sm">Campeonatos nacionais e internacionais sem travamentos para você não perder nenhum lance do seu time.</p>
-                </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Sistema 100% Estável • Sem Travamentos
+            </div>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight max-w-4xl mx-auto leading-tight mb-6">
+                TENHA TODOS OS STREAMINGS <span class="bg-gradient-to-r from-emerald-400 to-teal-300 bg-clip-text text-transparent">PAGANDO MUITO POUCO!</span>
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto mb-10">
+                Filmes, séries, canais ao vivo, futebol e lançamentos do cinema direto na sua TV, celular ou computador por apenas <strong class="text-emerald-400">R$ 30,00/mês</strong>.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://wa.me/5519999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20meu%20teste%20gratuito%20do%20PlayStream." target="_blank" class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-8 py-4 rounded-xl shadow-xl shadow-emerald-500/25 transition transform hover:-translate-y-0.5 text-base flex items-center justify-center gap-3">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i> QUERO MEU TESTE GRÁTIS
+                </a>
+                <a href="#planos" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-slate-200 font-semibold px-8 py-4 rounded-xl border border-slate-800 transition text-base">
+                    Ver Comparativo
+                </a>
             </div>
 
-            <!-- Card Imagem 2: Filmes e Séries -->
-            <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-xl hover:border-emerald-500/50 transition">
-                <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80" alt="Filmes e Séries" class="h-48 w-full object-cover">
-                <div class="p-6">
-                    <h3 class="text-xl font-bold mb-2 text-emerald-400"><i class="fa-solid fa-clapperboard mr-2"></i>Filmes e Séries</h3>
-                    <p class="text-slate-400 text-sm">Lançamentos do cinema e séries completas das principais plataformas de streaming reunidas em um só lugar.</p>
+            <!-- Imagens de Demonstração e Preços -->
+            <div class="mt-16 max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center" id="planos">
+                <!-- Imagem do Banner de Preços -->
+                <div class="relative rounded-2xl overflow-hidden border border-emerald-500/30 shadow-2xl bg-slate-900 p-2 flex items-center justify-center">
+                    <img src="banner.png" alt="Comparativo de Preços - Todos os Streamings por R$ 30,00" class="rounded-xl w-full h-[400px] object-contain bg-slate-950">
                 </div>
-            </div>
-
-            <!-- Card Imagem 3: Canais Abertos e Fechados -->
-            <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-xl hover:border-emerald-500/50 transition">
-                <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=80" alt="Canais Abertos e Fechados" class="h-48 w-full object-cover">
-                <div class="p-6">
-                    <h3 class="text-xl font-bold mb-2 text-emerald-400"><i class="fa-solid fa-tv mr-2"></i>Canais Abertos e Fechados</h3>
-                    <p class="text-slate-400 text-sm">Grade completa com centenas de canais em alta definição (HD e 4K) para toda a família.</p>
+                <!-- Nova Imagem (banner1.jpg) -->
+                <div class="relative rounded-2xl overflow-hidden border border-emerald-500/30 shadow-2xl bg-slate-900 p-2 flex items-center justify-center">
+                    <img src="banner1.jpg" alt="Canais e Conteúdos Disponíveis" class="rounded-xl w-full h-[400px] object-cover bg-slate-950">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SEÇÃO DE VANTAGENS -->
-    <section class="py-16 px-6 max-w-7xl mx-auto">
-        <div class="text-center max-w-3xl mx-auto mb-16">
-            <h2 class="text-3xl font-bold mb-4">Por que escolher o nosso serviço?</h2>
-            <p class="text-slate-400">Desenvolvido para entregar a melhor experiência de imagem e som sem complicações.</p>
-        </div>
-
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div class="bg-slate-900/60 border border-slate-800/80 p-8 rounded-2xl hover:border-emerald-500/50 transition">
-                <div class="w-12 h-12 bg-emerald-500/10 text-emerald-400 rounded-xl flex items-center justify-center text-xl mb-6 font-bold">
-                    <i class="fa-solid fa-bolt"></i>
-                </div>
-                <h3 class="text-xl font-semibold mb-3">Sem Travamentos</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">Servidores de alta performance com estabilidade garantida para você curtir seus jogos e filmes favoritos.</p>
+    <!-- Benefícios -->
+    <section id="beneficios" class="py-20 bg-slate-900/40 border-y border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Por que escolher o PlayStream?</h2>
+                <p class="text-slate-400 text-base">Desenvolvido para entregar a melhor experiência de entretenimento sem pesar no seu bolso.</p>
             </div>
-
-            <div class="bg-slate-900/60 border border-slate-800/80 p-8 rounded-2xl hover:border-emerald-500/50 transition">
-                <div class="w-12 h-12 bg-emerald-500/10 text-emerald-400 rounded-xl flex items-center justify-center text-xl mb-6 font-bold">
-                    <i class="fa-solid fa-mobile-screen"></i>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-900/80 border border-slate-800 p-8 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Sem Travamentos</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Servidores otimizados de alta performance para você assistir aos seus jogos e filmes favoritos com estabilidade total em alta definição.</p>
                 </div>
-                <h3 class="text-xl font-semibold mb-3">Compatibilidade Total</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">Funciona perfeitamente em Smart TVs, TV Box, computadores, tablets e celulares sem precisar de antena.</p>
-            </div>
-
-            <div class="bg-slate-900/60 border border-slate-800/80 p-8 rounded-2xl hover:border-emerald-500/50 transition">
-                <div class="w-12 h-12 bg-emerald-500/10 text-emerald-400 rounded-xl flex items-center justify-center text-xl mb-6 font-bold">
-                    <i class="fa-solid fa-film"></i>
+                <div class="bg-slate-900/80 border border-slate-800 p-8 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-tv"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Tudo em um Só Lugar</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Esqueça ter que pagar várias assinaturas separadas. Tenha acesso completo a uma grade gigante de conteúdos em um único aplicativo.</p>
                 </div>
-                <h3 class="text-xl font-semibold mb-3">Conteúdo Atualizado</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">Grade completa de canais abertos/fechados e um catálogo de filmes e séries atualizado semanalmente.</p>
-            </div>
-
-            <div class="bg-slate-900/60 border border-slate-800/80 p-8 rounded-2xl hover:border-emerald-500/50 transition">
-                <div class="w-12 h-12 bg-emerald-500/10 text-emerald-400 rounded-xl flex items-center justify-center text-xl mb-6 font-bold">
-                    <i class="fa-solid fa-headset"></i>
-                </div>
-                <h3 class="text-xl font-semibold mb-3">Suporte Dedicado</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">Equipe pronta para te ajudar na configuração inicial de forma rápida e humanizada pelo WhatsApp.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- SEÇÃO COMO FUNCIONA -->
-    <section class="py-16 px-6 bg-slate-900/40 border-y border-slate-800/50">
-        <div class="max-w-5xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-12">Como começar em 3 passos simples</h2>
-            <div class="grid md:grid-cols-3 gap-8 text-center">
-                <div class="p-6">
-                    <div class="w-12 h-12 bg-emerald-600 text-white font-bold rounded-full flex items-center justify-center mx-auto mb-4 text-lg shadow-lg">1</div>
-                    <h3 class="font-semibold text-lg mb-2">Peça o Teste</h3>
-                    <p class="text-slate-400 text-sm">Clique em qualquer botão do site e fale direto com nosso atendimento no WhatsApp.</p>
-                </div>
-                <div class="p-6">
-                    <div class="w-12 h-12 bg-emerald-600 text-white font-bold rounded-full flex items-center justify-center mx-auto mb-4 text-lg shadow-lg">2</div>
-                    <h3 class="font-semibold text-lg mb-2">Receba os Dados</h3>
-                    <p class="text-slate-400 text-sm">Enviaremos os dados de acesso e o passo a passo rápido para o seu aplicativo.</p>
-                </div>
-                <div class="p-6">
-                    <div class="w-12 h-12 bg-emerald-600 text-white font-bold rounded-full flex items-center justify-center mx-auto mb-4 text-lg shadow-lg">3</div>
-                    <h3 class="font-semibold text-lg mb-2">Aproveite</h3>
-                    <p class="text-slate-400 text-sm">Pronto! Agora é só curtir sua programação favorita com alta estabilidade.</p>
+                <div class="bg-slate-900/80 border border-slate-800 p-8 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Suporte Dedicado</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Atendimento rápido e humanizado via WhatsApp para te ajudar na instalação e configuração em qualquer dispositivo.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CALL TO ACTION FINAL -->
-    <section class="py-20 px-6 text-center max-w-4xl mx-auto">
-        <h2 class="text-3xl md:text-4xl font-extrabold mb-6">Pronto para transformar sua experiência?</h2>
-        <p class="text-slate-300 text-lg mb-8 max-w-2xl mx-auto">Não pague caro em pacotes tradicionais. Tenha tudo o que você gosta em um só lugar com suporte dedicado.</p>
-        <a href="https://wa.me/5519991733359?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20pedir%20meu%20teste%20gratuito." target="_blank" class="inline-flex items-center gap-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-lg px-10 py-4 rounded-xl transition shadow-xl shadow-emerald-600/40">
-            <i class="fa-brands fa-whatsapp text-2xl"></i> PEDIR TESTE GRATUITO AGORA
-        </a>
+    <!-- Dispositivos / Compatibilidade -->
+    <section id="compatibilidade" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Funciona em Qualquer Aparelho</h2>
+            <p class="text-slate-400 text-base max-w-xl mx-auto mb-12">Não necessita de cabos ou antenas complexas. Basta possuir conexão com a internet.</p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col items-center justify-center">
+                    <i class="fa-solid fa-tv text-4xl text-emerald-400 mb-3"></i>
+                    <span class="font-semibold text-sm">Smart TV</span>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col items-center justify-center">
+                    <i class="fa-solid fa-box text-4xl text-emerald-400 mb-3"></i>
+                    <span class="font-semibold text-sm">TV Box / Fire Stick</span>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col items-center justify-center">
+                    <i class="fa-solid fa-mobile-screen text-4xl text-emerald-400 mb-3"></i>
+                    <span class="font-semibold text-sm">Celular / Tablet</span>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col items-center justify-center">
+                    <i class="fa-solid fa-laptop text-4xl text-emerald-400 mb-3"></i>
+                    <span class="font-semibold text-sm">Computador / Notebook</span>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer class="py-8 px-6 border-t border-slate-900 text-center text-slate-500 text-sm">
-        <p>&copy; 2026 PlayStream. Todos os direitos reservados. Atendimento exclusivo via WhatsApp.</p>
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 rounded-lg bg-emerald-500 flex items-center justify-center text-slate-950 font-bold">
+                    <i class="fa-solid fa-play text-xs"></i>
+                </div>
+                <span class="text-lg font-extrabold tracking-wider text-white">PLAY<span class="text-emerald-400">STREAM</span></span>
+            </div>
+            <p class="text-xs text-slate-500">© 2026 PlayStream. Todos os direitos reservados.</p>
+            <div class="flex space-x-4 text-slate-400">
+                <a href="https://wa.me/5519999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20meu%20teste%20gratuito." target="_blank" class="hover:text-emerald-400 transition text-lg"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
     </footer>
-
-    <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
-    <a href="https://wa.me/5519991733359?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20pedir%20meu%20teste%20gratuito." target="_blank" class="fixed bottom-6 right-6 bg-emerald-600 hover:bg-emerald-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-2xl shadow-emerald-600/50 transition transform hover:scale-110 z-50" title="Fale conosco no WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
 
 </body>
 </html>
